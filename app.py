@@ -27,6 +27,10 @@ https://youtu.be/yyyy
 https://youtu.be/zzzz"""
 )
 
+st.caption(
+    "Cookies are loaded automatically from a local cookies.txt file or from the deployment environment."
+)
+
 download = st.button("Download")
 
 if download:
